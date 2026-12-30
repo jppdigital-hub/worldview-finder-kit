@@ -1,5 +1,11 @@
 # Worldview Finder version history
 
+## 1.1.0
+
+- Keep several stories under one question. Add a detail or a correction to the right story, even in a later chat.
+- Carry forward pauses, follow-up counts, and changes of mind. Older records still work. All 90 questions are unchanged.
+- The sample interview now shows two memories and a correction across sessions.
+
 ## 1.0.1
 
 - Wording update, approved by Paul. Five Life Story questions now say "memory" (or "time" in one case) instead of "moment". Four follow-ups lost notes meant for the AI or became clearer. The page, README and templates were rewritten in plainer words, and AGENTS.md and CLAUDE.md were added for coding agents.

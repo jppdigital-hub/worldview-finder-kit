@@ -8,6 +8,9 @@ You don't need to fill this in. The assistant writes it at the end of each sessi
 
 - Question ID `[LS-___ / WV-___ / P-___]`
 - Question as asked `[exact wording, including any scene anchor]`
+- Account ID `[AC-___ if relevant, shared across questions and sessions]`
+- Event date `[as recalled / unknown / not applicable]`
+- Relationship `[starts account / adds detail / corrects / changes view / session reflection]`
 - Links `[source entries, earlier answer or follow-up, when relevant]`
 - Source `[typed text / supplied transcript, unreviewed / participant-reviewed transcript]`
 - Answer date `[YYYY-MM-DD]`
@@ -20,13 +23,15 @@ You don't need to fill this in. The assistant writes it at the end of each sessi
 
 **Dated participant correction or addition, if any**
 
-`[YYYY-MM-DD · entry ID corrected or supplemented]`
+Give each new reply its own ID. Preserve the earlier entry unless withdrawn. Link the correction to the same account. Keep the answer date separate from when the event happened.
+
+`[new entry ID, YYYY-MM-DD, account ID if relevant, exact entry ID corrected or supplemented]`
 
 ```text
 [Paste the participant's exact correction or addition here.]
 ```
 
-Leave uncertainty intact. A changed view can be a new entry with a link back to the earlier answer. When a participant withdraws material, remove it and its dependent notes from the copy you're preparing.
+Leave uncertainty intact. A changed view can be a new entry with a link back to the earlier answer. When a participant withdraws material, remove it and its dependent notes, labels, links, and draft material from the copy you're preparing.
 
 If the same message includes directions for the interview, keep the directions in session notes. Preserve the answer itself as supplied.
 

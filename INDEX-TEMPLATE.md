@@ -12,11 +12,29 @@ You don't need to fill this in. The assistant writes it at the end of each sessi
 
 ## Questions touched
 
-| Question ID | Status | Date | Archive entry IDs |
-| --- | --- | --- | --- |
-| `[LS-___ or WV-___]` | `[answered / partial / skipped / held / revisit]` | `[YYYY-MM-DD]` | `[entry IDs or blank if none]` |
+Keep older rows and IDs. For each question, track how far the answer went separately from whether to bring it up again. An answered question can still be open to another memory.
 
-Use `partial` when more remains open. Use `held` when the participant asks to leave something alone for now. Link earlier entries if an answer already covers part of a later question. A missing row means the question hasn't been tracked here.
+| Question ID | Kind of answer | Depth and date | Account IDs or dated answer IDs |
+| --- | --- | --- | --- |
+| `[LS-___ or WV-___]` | [scenes, projects, chapter map, position, selection, or reflection] | [partial / answered / unknown, date] | [IDs, with the current choice marked if relevant] |
+
+### When to ask again
+
+| Question or account ID | Availability | Last offered / answered | Return condition and whether used | Passes |
+| --- | --- | --- | --- | --- |
+| [ID] | [available / skipped this session / parked / do not suggest / unknown] | [session IDs or unknown] | [brief note or archive pointer] | [count and last session] |
+
+Protect the whole question if the scope of a hold is unclear. Keep any earlier limits when updating an older index. Use unknown for missing history.
+
+## Stories and projects
+
+Highest account number used [number, including retired IDs]. Keep any limits the participant set for an individual story in the return table above. Keep one row per account. Use a neutral label or just the ID. Keep details in the archive.
+
+| Account ID and label | Question IDs | Progress | First and last recorded | Specific follow-ups used | Archive entry IDs |
+| --- | --- | --- | --- | --- | --- |
+| `[AC-___]` | [all related IDs] | [partial / complete for now / parked] | [dates] | [0, 1, 2 or unknown] | [IDs] |
+
+For answers without a story, keep the follow-up count with the question. List changed positions by date and entry ID. Mark which earlier entry each replaces. Keep separate closing reflections by session. Remove withdrawn material and dependent links. Never reuse its number.
 
 ## Chapters, if told
 

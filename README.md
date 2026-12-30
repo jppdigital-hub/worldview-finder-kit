@@ -1,6 +1,6 @@
 # Worldview Finder
 
-Version 1.0.1 · [Worldview Finder on PaulLinehan.co](https://paullinehan.co/resources/worldview-finder/)
+Version 1.1.0 · [Worldview Finder on PaulLinehan.co](https://paullinehan.co/resources/worldview-finder/)
 
 An interview you can run with an AI assistant. Start with a memory from your life. Over time, you can add the chapters of your story and put what you believe into your own words. You can start anywhere, skip anything, and stop whenever you want.
 
@@ -19,11 +19,21 @@ Prefer separate files? [PROMPT.md](PROMPT.md) has the instructions. The two ques
 
 Here's a [short made-up interview](EXAMPLE.md) that shows how a follow-up and a correction work.
 
+## You can answer the same question again
+
+Say you told a story about one of your best memories. A week later, another one comes to mind. Just say “I have another one.” Both stories go under the same question. If you remember a detail about the first one, say which story it goes with.
+
+You can finish one story and leave the other open. Say “not today” to pass for this session, “park this” to put it on hold, or “don't ask me about this again.” You can always bring it up yourself.
+
 ## Pick up where you left off
 
 In a new chat, give the assistant the instructions and both banks, paste your latest index, and add any archive answers it needs. Say “Resume from my index.” The index points back to your full answers. Keep the full archive even when you paste only a few entries.
 
+**Already started with an older version?** Keep your index and archive. Replace the old instructions with this version and say “Keep my earlier answers and anything I put on hold.” The assistant can group related replies as you go. You don't have to start over.
+
 A Project keeps the instructions and your record in one place, so you don't paste them every time. It's optional. Upload only the record or excerpts you're comfortable storing with that provider. Check your account's sharing and data settings before you add anything sensitive. Keep your own copy.
+
+If the instructions are too long for a project settings box, add `PROMPT.md` as a project file with both banks and ask the assistant to read it in full before starting.
 
 ### ChatGPT Projects
 
